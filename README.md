@@ -45,12 +45,15 @@ npm install
 npm start
 ```
 
+## Screenshot
+
+![Movie recommender chatbot interface](screenshots/chat-ui.png)
+
 ## My Role
 
 I built the frontend chat flow, backend chatbot engine, WebSocket connection, intent handling, and export/reset user flows.
 
 ## Limitations and Next Steps
 
-- Add screenshots after running the frontend locally.
 - Replace rule-based recommendations with an API or dataset-driven recommender.
 - Add tests for backend intent matching and frontend states.

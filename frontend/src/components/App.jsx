@@ -3,7 +3,7 @@ import ChatWindow from "./ChatWindow";
 import InputBar from "./InputBar";
 import LandingPage from "./LandingPage";
 
-const SERVER_URL = "ws://127.0.0.1:5000/chat";
+const SERVER_URL = process.env.REACT_APP_WS_URL || "ws://127.0.0.1:5000/chat";
 
 const App = () => {
   const [messages, setMessages] = useState([]);
